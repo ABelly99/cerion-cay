@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Cerion Cay simulation</title>
+<meta name="description" content="A 3D simulation of a $100 billion island resort. Watch 20,000 guests live a day, run the resort, walk around it, or hit it with a hurricane.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&display=swap"><link rel="stylesheet" href="style.css"></head>
+<body><canvas id="view" tabindex="0" aria-label="3D view of the resort"></canvas><canvas id="rain" aria-hidden="true"></canvas><div id="tags"></div>
+<header><div><h1>Cerion Cay</h1><div id="clock"><b id="time">6:00 am</b> <span id="date">Day 1</span></div></div>
+<div id="speeds" role="group" aria-label="Speed"><button data-s="0">Pause</button><button data-s="1">1 min/s</button><button data-s="5" aria-pressed="true">5</button><button data-s="20">20</button><button data-s="60">1 hour/s</button></div></header>
+<nav id="modes" aria-label="Mode"><button data-m="watch" aria-current="true">Watch</button><button data-m="manage">Manage</button><button data-m="walk">Walk</button><button data-m="test">Disasters</button></nav>
+<aside id="panel"><button id="fold" aria-label="Hide or show the panel">Hide</button><div id="body"></div></aside>
+<div id="stats"></div><div id="aim" hidden></div><div id="prompt" hidden></div><div id="pad" hidden aria-label="Walk stick"><i></i></div><button id="act" hidden>Use</button>
+<div id="load"><div><h2>Cerion Cay</h2><p id="lt">Building the islands…</p><div class="bar"><i id="lb"></i></div></div></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+<script type="module" src="app.js"></script></body></html>
